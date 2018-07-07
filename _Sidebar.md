@@ -1,3 +1,3 @@
-**[Cover](Cover)**
+**[Home](Home)**
 
 **[I. Introduction](I.-Introduction)**
