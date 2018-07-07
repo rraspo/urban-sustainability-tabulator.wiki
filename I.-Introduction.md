@@ -1,5 +1,5 @@
 ### **1.1 Presentation**
-The main intention of this project is to provide an easier and less technical interface to use the sustainable urban indicators created by the "Laboratorio Nacional de Vivienda y Comunidades Sustentables".
+The main intention of this project is to provide an easier and less technical interface to use the sustainable urban indicators * (TODO: add how many and a list) * created by the "Laboratorio Nacional de Vivienda y Comunidades Sustentables".
 
 ### **1.2 Situational analysis**
 
